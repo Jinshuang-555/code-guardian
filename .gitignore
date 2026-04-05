@@ -8,6 +8,7 @@ code-guardian
 # Environment variables — never commit these
 .env
 *.env
-
+.idea
+.claude
 # OS junk
 .DS_Store
